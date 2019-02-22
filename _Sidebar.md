@@ -1,0 +1,10 @@
+[Home](https://github.com/BlueDi/Snake-Cube/wiki)
+1. [Introduction](https://github.com/BlueDi/Snake-Cube/wiki/Introduction)
+2. [Representation](https://github.com/BlueDi/Snake-Cube/wiki/Representation)
+3. Representation of the Solver
+    1. [Positions on a List](https://github.com/BlueDi/Snake-Cube/wiki/Positions-on-a-list)
+    2. [Solver Strategy](https://github.com/BlueDi/Snake-Cube/wiki/Solver-Strategy)
+    3. [Optimization](https://github.com/BlueDi/Snake-Cube/wiki/Optimization)
+4. [Instructions](https://github.com/BlueDi/Snake-Cube/wiki/Instructions)
+5. [Results](https://github.com/BlueDi/Snake-Cube/wiki/Results)
+6. [Conclusions](https://github.com/BlueDi/Snake-Cube/wiki/Conclusions)
